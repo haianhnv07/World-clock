@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>World Clock</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="header">
+    <h1>🌍 World Clock</h1>
+
+    <div class="mode">
+        Display Mode:
+        <select id="displayMode">
+            <option value="both">Both</option>
+            <option value="digital">Digital</option>
+            <option value="analog">Analog</option>
+        </select>
+    </div>
+</div>
+
+<div class="container">
+
+<div class="card">
+<h3>VN Hanoi, Vietnam</h3>
+<div class="time" id="hanoi-time"></div>
+<div class="date" id="hanoi-date"></div>
+<canvas id="hanoi-clock" width="220" height="220"></canvas>
+</div>
+
+<div class="card">
+<h3>MM Yangon, Myanmar</h3>
+<div class="time" id="yangon-time"></div>
+<div class="date" id="yangon-date"></div>
+<canvas id="yangon-clock" width="220" height="220"></canvas>
+</div>
+
+<div class="card">
+<h3>KR Seoul, Korea</h3>
+<div class="time" id="seoul-time"></div>
+<div class="date" id="seoul-date"></div>
+<canvas id="seoul-clock" width="220" height="220"></canvas>
+</div>
+
+<div class="card">
+<h3>JP Tokyo, Japan</h3>
+<div class="time" id="tokyo-time"></div>
+<div class="date" id="tokyo-date"></div>
+<canvas id="tokyo-clock" width="220" height="220"></canvas>
+</div>
+
+<div class="card">
+<h3>SG Singapore</h3>
+<div class="time" id="singapore-time"></div>
+<div class="date" id="singapore-date"></div>
+<canvas id="singapore-clock" width="220" height="220"></canvas>
+</div>
+
+<div class="card">
+<h3>MY Kuala Lumpur, Malaysia</h3>
+<div class="time" id="kl-time"></div>
+<div class="date" id="kl-date"></div>
+<canvas id="kl-clock" width="220" height="220"></canvas>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html> 

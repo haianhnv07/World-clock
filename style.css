@@ -1,0 +1,47 @@
+body{
+    font-family: Arial;
+    margin:0;
+    text-align:center;
+    background: linear-gradient(90deg,#6a6cd3,#7b5bc9);
+    color:white;
+}
+
+h1{
+    margin-top:20px;
+}
+
+.mode{
+    width:100%;
+    text-align:center;
+    margin:20px 0 30px 0;
+    font-size:18px;
+}
+
+select{
+    margin-left:10px;
+    padding:5px 10px;
+    border-radius:6px;
+}
+
+.container{
+    max-width:1200px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.card{
+    background:#eaeaea;
+    padding:20px;
+    border-radius:12px;
+    color:black;
+}
+
+.time{
+    font-size:22px;
+    margin:10px 0 15px 0;
+}
+.hide{
+    display:none;
+}
